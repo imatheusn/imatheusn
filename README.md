@@ -1,6 +1,6 @@
 ### Olá, eu sou o Matheus Natã 👋
 
-Profissional de **Educação Física**, graduando em **Fisioterapia** e entusiasta de **Ciência de Dados aplicada à Saúde, Epidemiologia e Reabilitação**. Meu objetivo é unir a prática clínica e do treinamento de força com análise estatística rigorosa e reprodutível para responder perguntas reais em saúde pública e desempenho humano.
+Profissional de **Educação Física**, **estudante de Fisioterapia** (UNINTER) e entusiasta de **Ciência de Dados aplicada à Saúde, Epidemiologia e Reabilitação**. Meu objetivo é unir a prática clínica e do treinamento de força com análise estatística rigorosa e reprodutível para responder perguntas reais em saúde pública e desempenho humano.
 
 ---
 
