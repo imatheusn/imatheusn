@@ -29,7 +29,7 @@ Profissional de **Educação Física**, **estudante de Fisioterapia** (UNINTER) 
 ---
 
 ### Idiomas
-- **Português** (nativo) · **Inglês** (prática ativa e leitura técnica) · **Francês, Alemão e Italiano** (em estudo)
+- **Português** (nativo) · **Inglês** (prática ativa e leitura técnica) · **Francês e Italiano** (em estudo)
 
 ---
 
@@ -67,7 +67,7 @@ Physical Education professional, **Physiotherapy student** (UNINTER) and enthusi
 ---
 
 ### Languages
-- **Portuguese** (native) · **English** (active practice and technical reading) · **French, German and Italian** (studying)
+- **Portuguese** (native) · **English** (active practice and technical reading) · **French and Italian** (studying)
 
 ---
 
