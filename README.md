@@ -16,8 +16,6 @@ Profissional de **Educação Física**, **estudante de Fisioterapia** (UNINTER) 
 
 ### O que estou construindo e estudando
 - **Análise Epidemiológica & Modelagem Preditiva em Saúde:** Manipulação de microdados complexos do IBGE (**PNS 2019**), amostragem complexa, regressão logística ponderada, calibração de modelos, *Machine Learning* (XGBoost) e auditoria de desempenho por subgrupos (aderente às diretrizes **TRIPOD+AI**).
-- **Biomecânica & Pesquisa Acadêmica:** Revisão sobre profundidade do agachamento, controle da curvatura lombar neutra e compensações motoras no treinamento de força.
-- **Desenvolvimento & Automação:** Construção de aplicações de estudo de idiomas, scripts de automação em Google Apps Script / Planilhas e experimentação com LLMs locais.
 
 ---
 
@@ -54,8 +52,6 @@ Physical Education professional, **Physiotherapy student** (UNINTER) and enthusi
 
 ### What I'm building and studying
 - **Epidemiological Analysis & Predictive Modeling in Health:** Handling complex IBGE microdata (**PNS 2019**), complex sampling, weighted logistic regression, model calibration, *Machine Learning* (XGBoost) and subgroup performance auditing (following the **TRIPOD+AI** guidelines).
-- **Biomechanics & Academic Research:** Review on squat depth, neutral lumbar curvature control and motor compensations in strength training.
-- **Development & Automation:** Building language-study apps, automation scripts in Google Apps Script / Sheets and experimenting with local LLMs.
 
 ---
 
